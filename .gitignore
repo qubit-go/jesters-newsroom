@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Operating system & editor files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs
+*.log
+
+# Binaries & external tools
+bin/
+
+# Temporary / Scratch files
+scratch/
+
+# Large media files (rendered video & audio)
+*.mp4
+*.wav
+*.mp3
+*.mov
+*.avi
+*.mkv
+
+# Ephemeral episode test runs & render subdirectories
+artifacts/episodes/EP_RUN_*
+artifacts/episodes/**/audio/
+artifacts/episodes/**/scenes/
+artifacts/real_world_run/
+artifacts/audio/
+artifacts/lipsync_vertical_slice/
+artifacts/test_jester_cutout.png
+
+# Large raw character generations (uncropped 50MB+ source images)
+assets/visual_library/raw_characters_fullbody/

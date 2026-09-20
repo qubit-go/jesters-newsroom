@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "scene_id": "SCENE-001",
+      "speaker": "JESTER",
+      "text": "Stop scrolling! Here's the story everyone is buzzing about: Europe’s Energy Policy: A Masterclass in Watching Your Gas Tank Become an Extinct Species!",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-001.wav",
+      "duration": 10.764,
+      "provider": "azure",
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-002",
+      "speaker": "SENIOR",
+      "text": "In our lead investigation: Energy Security Alert: Saudi Pipeline Disruptions Exacerbate Europe’s Crude Supply Crisis. Verification confirms: Primary reporting from Euronews corroborates the timeline of the infrastructure shutdown following regional drone activity.",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-002.wav",
+      "duration": 18.0,
+      "provider": "azure",
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-003",
+      "speaker": "JESTER",
+      "text": "That's right, the official records are in, and reality actually showed up to work today!",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-003.wav",
+      "duration": 5.184,
+      "provider": "azure",
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-004",
+      "speaker": "SENIOR",
+      "text": "Available evidence indicates this is probable, though pending further verification: While Middle East Eye reports this directive, the claim is currently restricted to this singular source's interpretation of events. It remains probable pending confirmation from official Saudi ministry bulletins or secondary trade confirmations.",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-004.wav",
+      "duration": 20.772,
+      "provider": "azure",
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-005",
+      "speaker": "JESTER",
+      "text": "Which means everyone has an opinion, and none of them checked the receipts!",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-005.wav",
+      "duration": 4.752,
+      "provider": "azure",
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-006",
+      "speaker": "SENIOR",
+      "text": "The key takeaway: Recent drone attacks on Saudi Arabian pipeline infrastructure, coupled with broader instability in the Strait of Hormuz, have triggered a significant oil supply shock for European markets. European refineries face immediate delivery constraints, with benchmark prices reflecting mounting economic and inflationary pressures across the EU. Meanwhile, critical questions remain unresolved: What is the estimated duration of the Petroline shutdown, and when is full capacity expected to resume?",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-006.wav",
+      "duration": 31.644,
+      "provider": "azure",
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    {
+      "scene_id": "SCENE-007",
+      "speaker": "JESTER",
+      "text": "Stay sharp, stay skeptical, and remember: Europe’s Energy Policy: A Masterclass in Watching Your Gas Tank Become an Extinct Species. Good night!",
+      "audio_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/audio/SCENE-007.wav",
+      "duration": 10.656,
+      "provider": "azure",
+      "voice": "en-US-BrianMultilingualNeural"
+    }
+  ],
+  "total_duration": 101.772
+}

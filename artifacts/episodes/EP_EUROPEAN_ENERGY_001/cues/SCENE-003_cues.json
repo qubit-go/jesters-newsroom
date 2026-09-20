@@ -1,0 +1,169 @@
+{
+  "scene_id": "SCENE-003",
+  "character_id": "JESTER_001",
+  "audio_duration": 5.184,
+  "cue_count": 32,
+  "source_audio_hash": "b9361662801e4daf87ee5f064df13699cf987d76250b31ae845446297b5ab003",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.1,
+      "mouth_shape": "X"
+    },
+    {
+      "start": 0.1,
+      "end": 0.44,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 0.44,
+      "end": 0.51,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 0.51,
+      "end": 0.58,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 0.58,
+      "end": 0.72,
+      "mouth_shape": "X"
+    },
+    {
+      "start": 0.72,
+      "end": 0.82,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 0.82,
+      "end": 0.89,
+      "mouth_shape": "G"
+    },
+    {
+      "start": 0.89,
+      "end": 1.03,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 1.03,
+      "end": 1.1,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 1.1,
+      "end": 1.17,
+      "mouth_shape": "H"
+    },
+    {
+      "start": 1.17,
+      "end": 1.24,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 1.24,
+      "end": 1.38,
+      "mouth_shape": "E"
+    },
+    {
+      "start": 1.38,
+      "end": 1.52,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 1.52,
+      "end": 1.59,
+      "mouth_shape": "D"
+    },
+    {
+      "start": 1.59,
+      "end": 2.01,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 2.01,
+      "end": 2.43,
+      "mouth_shape": "X"
+    },
+    {
+      "start": 2.43,
+      "end": 2.51,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 2.51,
+      "end": 2.79,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 2.79,
+      "end": 2.86,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 2.86,
+      "end": 3.21,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 3.21,
+      "end": 3.35,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 3.35,
+      "end": 3.7,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 3.7,
+      "end": 3.77,
+      "mouth_shape": "E"
+    },
+    {
+      "start": 3.77,
+      "end": 3.84,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 3.84,
+      "end": 3.92,
+      "mouth_shape": "A"
+    },
+    {
+      "start": 3.92,
+      "end": 4.21,
+      "mouth_shape": "F"
+    },
+    {
+      "start": 4.21,
+      "end": 4.28,
+      "mouth_shape": "E"
+    },
+    {
+      "start": 4.28,
+      "end": 4.35,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 4.35,
+      "end": 4.49,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 4.49,
+      "end": 4.7,
+      "mouth_shape": "C"
+    },
+    {
+      "start": 4.7,
+      "end": 4.77,
+      "mouth_shape": "B"
+    },
+    {
+      "start": 4.77,
+      "end": 5.18,
+      "mouth_shape": "X"
+    }
+  ]
+}

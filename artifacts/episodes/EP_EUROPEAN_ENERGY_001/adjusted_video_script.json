@@ -1,0 +1,100 @@
+{
+  "title": "Energy Security Alert: Saudi Pipeline Disruptions Exacerbate Europe’s Crude Supply Crisis",
+  "hook": "Europe’s Energy Policy: A Masterclass in Watching Your Gas Tank Become an Extinct Species",
+  "target_duration": 101.77199999999999,
+  "format": "standard_7_beat",
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "target_duration": 10.764,
+      "speaker": "JESTER",
+      "beat": "HOOK",
+      "dialogue": "Stop scrolling! Here's the story everyone is buzzing about: Europe’s Energy Policy: A Masterclass in Watching Your Gas Tank Become an Extinct Species!",
+      "visual": "High-energy cold open with Jester breaking the fourth wall and animated headline banner.",
+      "claim_ids": [],
+      "caption": "HOOK: Europe’s Energy Policy: A Masterclass in Watching Your Gas T...",
+      "transition": "fade_in",
+      "sound_effect": "ding"
+    },
+    {
+      "scene_id": "SCENE-002",
+      "target_duration": 18.0,
+      "speaker": "SENIOR",
+      "beat": "LEAD_FACT",
+      "dialogue": "In our lead investigation: Energy Security Alert: Saudi Pipeline Disruptions Exacerbate Europe’s Crude Supply Crisis. Verification confirms: Primary reporting from Euronews corroborates the timeline of the infrastructure shutdown following regional drone activity.",
+      "visual": "Broadcast news desk with breaking news graphic banner and verified source dossier for CLM-NEWS-001.",
+      "claim_ids": [
+        "CLM-NEWS-001"
+      ],
+      "caption": "[VERIFIED] CLM-NEWS-001: Energy Security Alert: Saudi Pipeline Disruptions ...",
+      "transition": "cut",
+      "sound_effect": "news_intro_chime"
+    },
+    {
+      "scene_id": "SCENE-003",
+      "target_duration": 5.184,
+      "speaker": "JESTER",
+      "beat": "REACTION",
+      "dialogue": "That's right, the official records are in, and reality actually showed up to work today!",
+      "visual": "Jester reacting with satirical graphics, expressive gestures, and animated emphasis overlay.",
+      "claim_ids": [
+        "CLM-NEWS-001"
+      ],
+      "caption": "REALITY CHECK",
+      "transition": "whip_pan",
+      "sound_effect": "bell"
+    },
+    {
+      "scene_id": "SCENE-004",
+      "target_duration": 20.772,
+      "speaker": "SENIOR",
+      "beat": "CONTEXT_DISPUTE",
+      "dialogue": "Available evidence indicates this is probable, though pending further verification: While Middle East Eye reports this directive, the claim is currently restricted to this singular source's interpretation of events. It remains probable pending confirmation from official Saudi ministry bulletins or secondary trade confirmations.",
+      "visual": "Probable assessment meter graphic displaying confidence for CLM-SKEP-003.",
+      "claim_ids": [
+        "CLM-SKEP-003"
+      ],
+      "caption": "[PROBABLE] CLM-SKEP-003",
+      "transition": "cut",
+      "sound_effect": null
+    },
+    {
+      "scene_id": "SCENE-005",
+      "target_duration": 4.752,
+      "speaker": "JESTER",
+      "beat": "INTERPRETATION",
+      "dialogue": "Which means everyone has an opinion, and none of them checked the receipts!",
+      "visual": "Jester delivering satirical commentary with spinning question mark icons and split screen.",
+      "claim_ids": [
+        "CLM-SKEP-003"
+      ],
+      "caption": "COMEDIC TAKE",
+      "transition": "whip_pan",
+      "sound_effect": "ding"
+    },
+    {
+      "scene_id": "SCENE-006",
+      "target_duration": 31.644,
+      "speaker": "SENIOR",
+      "beat": "TAKEAWAY",
+      "dialogue": "The key takeaway: Recent drone attacks on Saudi Arabian pipeline infrastructure, coupled with broader instability in the Strait of Hormuz, have triggered a significant oil supply shock for European markets. European refineries face immediate delivery constraints, with benchmark prices reflecting mounting economic and inflationary pressures across the EU. Meanwhile, critical questions remain unresolved: What is the estimated duration of the Petroline shutdown, and when is full capacity expected to resume?",
+      "visual": "Investigative board highlighting key executive summary takeaway and pending questions.",
+      "claim_ids": [],
+      "caption": "KEY TAKEAWAY",
+      "transition": "cut",
+      "sound_effect": null
+    },
+    {
+      "scene_id": "SCENE-007",
+      "target_duration": 10.656,
+      "speaker": "JESTER",
+      "beat": "PUNCHLINE",
+      "dialogue": "Stay sharp, stay skeptical, and remember: Europe’s Energy Policy: A Masterclass in Watching Your Gas Tank Become an Extinct Species. Good night!",
+      "visual": "Jester taking a dramatic bow as studio lights dim and verified source cards slide into view.",
+      "claim_ids": [],
+      "caption": "FACTS FIRST · SATIRE SECOND",
+      "transition": "fade_out",
+      "sound_effect": "rimshot"
+    }
+  ]
+}

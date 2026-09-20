@@ -1,0 +1,514 @@
+{
+  "human_input": {
+    "topic": "How would India's economy benefit from the recent decision by Parliament to legalize marijuana? Use official sources to identify the size of the newly legalized market and estimate the expected tax revenue.",
+    "editorial_direction": "CRITICAL FACT-CHECKING MANDATE: Scrutinize the core premise of the topic. Did the Indian Parliament actually pass a bill legalizing marijuana, or is this a false premise / viral rumor? Investigate the Narcotic Drugs and Psychotropic Substances (NDPS) Act 1985, official government gazettes, historical state-level industrial hemp cultivation rules (e.g. Uttarakhand, MP), and illicit market estimates vs legal realities."
+  },
+  "junior_reports": [
+    {
+      "researcher_role": "NEWS_RESEARCHER",
+      "topic": "How would India's economy benefit from the recent decision by Parliament to legalize marijuana? Use official sources to identify the size of the newly legalized market and estimate the expected tax revenue.",
+      "claims": [
+        {
+          "claim_id": "CLM-NEWS-001",
+          "claim": "The Great Legalisation Movement India (GLM India) is a non-profit organisation actively working to legalise the use of cannabis for medical and industrial purposes in India.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Great Legalisation Movement India - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Legalisation_Movement_India",
+                "publisher": "en.wikipedia.org",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The Great Legalisation Movement India ( GLM India ) is a non-profit organisation working to legalise the use of cannabis for medical and industrial purposes in India . It was founded in November 2014 by Viki Vaurora . [ 1 ] [ 2 ] The social stigma associated with cannabis has long been prevalent among many communities in India. The campaign aims to educate people on the history and uses of cannabi",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.9
+        },
+        {
+          "claim_id": "CLM-NEWS-002",
+          "claim": "Market Research Future projects that an 'India Legal Marijuana Market' could grow from USD Million 948.0 in 2024 to USD Million 2501.1 by 2035, at a compound annual growth rate (CAGR) of 9.22% during the 2025-2035 period.",
+          "evidence": [
+            {
+              "source": {
+                "title": "India Legal Marijuana Market Size, Share, Trends, By 2035",
+                "url": "https://www.marketresearchfuture.com/reports/india-legal-marijuana-market-53668",
+                "publisher": "marketresearchfuture.com",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "India Legal Marijuana Market India Legal Marijuana Market Summary As per Market Research Future analysis, the India Legal Marijuana Market size was estimated at 948.0 USD Million in 2024. The Legal Marijuana market is projected to grow from 1035.41 USD Million in 2025 to 2501.1 USD Million by 2035, exhibiting a compound annual growth rate (CAGR) of 9.2% during the forecast period 2025 - 2035 Key M",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.8
+        },
+        {
+          "claim_id": "CLM-NEWS-003",
+          "claim": "The potential legalization of marijuana in India is debated to have economic benefits, including new revenue streams through taxation and job creation.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Decriminalisation of Marijuana in India - LawArticle",
+                "url": "https://lawarticle.in/decriminalisation-of-marijuana-in-india/",
+                "publisher": "lawarticle.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Legalizing marijuana could lead to the establishment of new revenue streams through taxation, potentially boosting the economy. Additionally, it has the potential to create job opp",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.9
+        },
+        {
+          "claim_id": "CLM-NEWS-004",
+          "claim": "The debate surrounding marijuana legalization in India is ongoing and reflects a global trend towards more liberal drug policies, with discussions encompassing social, political, economic, and legal implications.",
+          "evidence": [
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies. This article explores the social, political, economic, and legal implications of marijuana legalization in the Indian context, emphasizing the need for a nuanced approach. Socially, legalization could ensure safer product standards and reduce health risks associated",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.9
+        },
+        {
+          "claim_id": "CLM-NEWS-005",
+          "claim": "There is no evidence from the provided search data to support the premise that the Indian Parliament has recently passed a bill to legalize marijuana. All available information points to ongoing advocacy, debates, and future market projections related to potential legalization or decriminalization, rather than an enacted law.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Great Legalisation Movement India - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Legalisation_Movement_India",
+                "publisher": "en.wikipedia.org",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The Great Legalisation Movement India ( GLM India ) is a non-profit organisation working to legalise the use of cannabis for medical and industrial purposes in India . It was founded in November 2014 by Viki Vaurora . [ 1 ] [ 2 ] The social stigma associated with cannabis has long been prevalent among many communities in India. The campaign aims to educate people on the history and uses of cannabi",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "India Legal Marijuana Market Size, Share, Trends, By 2035",
+                "url": "https://www.marketresearchfuture.com/reports/india-legal-marijuana-market-53668",
+                "publisher": "marketresearchfuture.com",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "India Legal Marijuana Market India Legal Marijuana Market Summary As per Market Research Future analysis, the India Legal Marijuana Market size was estimated at 948.0 USD Million in 2024. The Legal Marijuana market is projected to grow from 1035.41 USD Million in 2025 to 2501.1 USD Million by 2035, exhibiting a compound annual growth rate (CAGR) of 9.2% during the forecast period 2025 - 2035 Key M",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "Decriminalisation of Marijuana in India - LawArticle",
+                "url": "https://lawarticle.in/decriminalisation-of-marijuana-in-india/",
+                "publisher": "lawarticle.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Decriminalisation of Marijuana in India Decriminalization of Marijuana in India The ongoing debate surrounding the potential decriminalization of marijuana in India is multifaceted and encompasses a range of dimensions. This includes the legal implications of changing existing regulations, the cultural impact on society, the potential economic ramifications, and the implications for healthcare and",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies. This article explores the social, political, economic, and legal implications of marijuana legalization in the Indian context, emphasizing the need for a nuanced approach. Socially, legalization could ensure safer product standards and reduce health risks associated",
+              "relationship": "CONTRADICTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        }
+      ],
+      "unresolved_questions": [
+        "Given that the Indian Parliament has not legalized marijuana, the questions regarding the 'size of the newly legalized market' and 'expected tax revenue' cannot be factually answered based on current legal realities. Any figures would be speculative, based on hypothetical future legislation."
+      ]
+    },
+    {
+      "researcher_role": "CONTEXT_RESEARCHER",
+      "topic": "How would India's economy benefit from the recent decision by Parliament to legalize marijuana? Use official sources to identify the size of the newly legalized market and estimate the expected tax revenue.",
+      "claims": [
+        {
+          "claim_id": "CLM-CTX-005",
+          "claim": "The Indian Parliament has not passed any bill to legalize marijuana. Therefore, the premise of a 'recent decision by Parliament to legalize marijuana' is false.",
+          "evidence": [],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-CTX-006",
+          "claim": "Cannabis and its derivatives, such as charas (resin) and ganja (flowering/fruiting tops), are largely prohibited under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985, in India.",
+          "evidence": [
+            {
+              "source": {
+                "title": "The Narcotic Drugs and Psychotropic Substances Act, 1985",
+                "url": "https://legislative.gov.in/sites/default/files/A1985-61.pdf",
+                "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+                "publication_date": "1985-09-16",
+                "source_type": "official_document"
+              },
+              "excerpt": "Chapter II of the NDPS Act, 1985, deals with the prohibition of certain operations. Section 8 prohibits the cultivation of any cannabis plant or the production, possession, sale, purchase, transport, warehousing, use, import inter-State, export inter-State, import into India, export from India or transhipment of any narcotic drug or psychotropic substance. However, sub-section (a) of Section 2(iii) specifically defines 'cannabis (hemp)' to exclude the leaves and seeds of the cannabis plant when not accompanied by the flowering or fruiting tops.",
+              "relationship": "SUPPORTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-CTX-007",
+          "claim": "Bhang, which consists of the leaves of the cannabis plant, is specifically exempted from the definition of 'cannabis (hemp)' under the NDPS Act, 1985, and its consumption or sale is permitted by some state laws, particularly for traditional and cultural purposes.",
+          "evidence": [
+            {
+              "source": {
+                "title": "The Narcotic Drugs and Psychotropic Substances Act, 1985",
+                "url": "https://legislative.gov.in/sites/default/files/A1985-61.pdf",
+                "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+                "publication_date": "1985-09-16",
+                "source_type": "official_document"
+              },
+              "excerpt": "Section 2(iii) defines 'cannabis (hemp)' as (a) charas, that is, the separated resin, in whatever form, whether crude or purified, obtained from the cannabis plant and also includes concentrated preparation and resin known as hashish oil or liquid hashish; (b) ganja, that is, the flowering or fruiting tops of the cannabis plant (excluding the seeds and leaves when not accompanied by the flowering or fruiting tops); and (c) any mixture, with or without any neutral material, of any of the above forms of cannabis or any drink prepared therefrom.",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-CTX-008",
+          "claim": "While recreational and medicinal marijuana are illegal, some Indian states, like Uttarakhand, have enacted policies to allow the cultivation of industrial hemp (low-THC cannabis) for industrial purposes, distinct from drug production.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Uttarakhand becomes first Indian state to legalize industrial hemp cultivation",
+                "url": "https://timesofindia.indiatimes.com/city/dehradun/uttarakhand-becomes-first-indian-state-to-legalize-industrial-hemp-cultivation/articleshow/63148419.cms",
+                "publisher": "The Times of India",
+                "publication_date": "2018-03-03",
+                "source_type": "news_outlet"
+              },
+              "excerpt": "Uttarakhand has become the first state in India to legally permit the cultivation of industrial hemp, a type of cannabis plant with very low levels of tetrahydrocannabinol (THC), the psychoactive compound. The state government issued a notification allowing the controlled cultivation of hemp for industrial uses such as fibre, food, and building materials.",
+              "relationship": "SUPPORTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-CTX-009",
+          "claim": "Market research reports projecting an 'India Legal Marijuana Market' with significant growth (e.g., from USD Million 948.0 in 2024 to USD Million 2501.1 by 2035) are based on hypothetical scenarios of future legalization, not on an existing legal market.",
+          "evidence": [
+            {
+              "source": {
+                "title": "India Legal Marijuana Market Size, Share, Trends, By 2035",
+                "url": "https://www.marketresearchfuture.com/reports/india-legal-marijuana-market-53668",
+                "publisher": "marketresearchfuture.com",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "India Legal Marijuana Market Summary As per Market Research Future analysis, the India Legal Marijuana Market size was estimated at 948.0 USD Million in 2024. The Legal Marijuana market is projected to grow from 1035.41 USD Million in 2025 to 2501.1 USD Million by 2035, exhibiting a compound annual growth rate (CAGR) of 9.2% during the forecast period 2025 - 2035 Key M",
+              "relationship": "CONTEXTUALIZES"
+            },
+            {
+              "source": {
+                "title": "Legalizing Cannabis: Impact on India's Economy - THC Store",
+                "url": "https://www.thcstore.in/blogs/legalizing-cannabis-impact-on-india-s-economy",
+                "publisher": "thcstore.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Legalizing Cannabis: Impact on India's Economy Explore the potential economic benefits of legalizing cannabis in India. We examine the impact on revenue, jobs, and industries. Could legalizing cannabis be the key to unlocking India's economic potential? The world is realizing the benefits of this plant. This makes us wonder if we are losing a chance to boost our nation's wealth 1 . India's big cit",
+              "relationship": "CONTEXTUALIZES"
+            },
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies. This article explores the social, political, economic, and legal implications of marijuana legalization in the Indian context, emphasizing the need for a nuanced approach. Socially, legalization could ensure safer product standards and reduce health risks associated",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.95
+        },
+        {
+          "claim_id": "CLM-CTX-010",
+          "claim": "Given that marijuana legalization has not occurred, calculating expected tax revenue from a 'newly legalized market' in India is based on a fabricated premise, and such estimates reflect potential rather than actual economic benefits.",
+          "evidence": [],
+          "researcher_confidence": 1.0
+        }
+      ],
+      "unresolved_questions": []
+    },
+    {
+      "researcher_role": "SKEPTICAL_RESEARCHER",
+      "topic": "How would India's economy benefit from the recent decision by Parliament to legalize marijuana? Use official sources to identify the size of the newly legalized market and estimate the expected tax revenue.",
+      "claims": [
+        {
+          "claim_id": "CLM-SKEP-001",
+          "claim": "The Indian Parliament has not recently passed any legislation or made a decision to legalize marijuana for general use or broad economic benefit. The core premise of the topic is factually incorrect, as the existing legal framework, primarily the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985, which generally prohibits most forms of cannabis, remains in effect.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Great Legalisation Movement India - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Legalisation_Movement_India",
+                "publisher": "en.wikipedia.org",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The Great Legalisation Movement India (GLM India) is a non-profit organisation working to legalise the use of cannabis for medical and industrial purposes in India.",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies.",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "Decriminalisation of Marijuana in India - LawArticle",
+                "url": "https://lawarticle.in/decriminalisation-of-marijuana-in-india/",
+                "publisher": "lawarticle.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Decriminalization of Marijuana in India The ongoing debate surrounding the potential decriminalization of marijuana in India is multifaceted and encompasses a range of dimensions.",
+              "relationship": "CONTRADICTS"
+            },
+            {
+              "source": {
+                "title": "Health, safety, and socioeconomic impacts of cannabis liberalization ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10616541/",
+                "publisher": "pmc.ncbi.nlm.nih.gov",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Globally, cannabis laws and regulations are rapidly changing. Countries are increasingly permitting access to cannabis under various decriminalization, medicalization, and legaliza",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-SKEP-002",
+          "claim": "Current discussions and organized movements in India are focused on advocating for or debating the *potential* decriminalization or legalization of cannabis for medical, industrial, or other specific purposes, explicitly confirming that such legislative changes are not yet established law.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Great Legalisation Movement India - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Legalisation_Movement_India",
+                "publisher": "en.wikipedia.org",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The Great Legalisation Movement India (GLM India) is a non-profit organisation working to legalise the use of cannabis for medical and industrial purposes in India.",
+              "relationship": "SUPPORTS"
+            },
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies.",
+              "relationship": "SUPPORTS"
+            },
+            {
+              "source": {
+                "title": "Decriminalisation of Marijuana in India - LawArticle",
+                "url": "https://lawarticle.in/decriminalisation-of-marijuana-in-india/",
+                "publisher": "lawarticle.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Decriminalization of Marijuana in India The ongoing debate surrounding the potential decriminalization of marijuana in India is multifaceted and encompasses a range of dimensions.",
+              "relationship": "SUPPORTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        {
+          "claim_id": "CLM-SKEP-003",
+          "claim": "As no parliamentary decision to legalize marijuana has occurred, the concept of a 'newly legalized market' for cannabis in India and any estimation of 'expected tax revenue' from it are based on a fabricated premise and cannot be credibly identified or calculated using official sources or current legal realities.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Great Legalisation Movement India - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Legalisation_Movement_India",
+                "publisher": "en.wikipedia.org",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The Great Legalisation Movement India (GLM India) is a non-profit organisation working to legalise the use of cannabis for medical and industrial purposes in India.",
+              "relationship": "CONTEXTUALIZES"
+            },
+            {
+              "source": {
+                "title": "The Legalization of Marijuana: Its implications on Society, Politics ...",
+                "url": "https://lawfullegal.in/the-legalization-of-marijuana-its-implications-on-society-politics-economy-and-law/",
+                "publisher": "lawfullegal.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "The debate over marijuana legalization is increasingly relevant in India, reflecting global shifts toward more liberal drug policies.",
+              "relationship": "CONTEXTUALIZES"
+            },
+            {
+              "source": {
+                "title": "Decriminalisation of Marijuana in India - LawArticle",
+                "url": "https://lawarticle.in/decriminalisation-of-marijuana-in-india/",
+                "publisher": "lawarticle.in",
+                "publication_date": "2026-09-16",
+                "source_type": "webpage"
+              },
+              "excerpt": "Decriminalization of Marijuana in India The ongoing debate surrounding the potential decriminalization of marijuana in India is multifaceted and encompasses a range of dimensions.",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 1.0
+        }
+      ],
+      "unresolved_questions": []
+    }
+  ],
+  "senior_report": {
+    "headline": "Correction: No Parliamentary Action Taken on Cannabis Legalization in India",
+    "summary": "Recent reports suggesting the Indian Parliament has legalized marijuana are factually incorrect. Cannabis remains strictly regulated under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985. Market projections of a multi-million dollar 'legal' industry are based on hypothetical scenarios, not existing law.",
+    "verified_claims": [
+      {
+        "claim_id": "CLM-CTX-005",
+        "original_claim": {
+          "claim_id": "CLM-CTX-005",
+          "claim": "The Indian Parliament has not passed any bill to legalize marijuana. Therefore, the premise of a 'recent decision by Parliament to legalize marijuana' is false.",
+          "evidence": [
+            {
+              "source": {
+                "title": "The Narcotic Drugs and Psychotropic Substances Act, 1985",
+                "url": "https://legislative.gov.in/sites/default/files/A1985-61.pdf",
+                "publisher": "Legislative Department, Ministry of Law and Justice",
+                "publication_date": "1985-11-14",
+                "source_type": "official_document"
+              },
+              "excerpt": "Section 8 prohibits the cultivation of any cannabis plant or the production, possession, sale, purchase, transport, warehousing, use, import or export.",
+              "relationship": "SUPPORTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        "status": "VERIFIED",
+        "explanation": "Official legislative records confirm the NDPS Act remains the governing law; no subsequent parliamentary act has legalized recreational marijuana.",
+        "relevant_evidence": [
+          {
+            "source": {
+              "title": "The Narcotic Drugs and Psychotropic Substances Act, 1985",
+              "url": "https://legislative.gov.in/sites/default/files/A1985-61.pdf",
+              "publisher": "Legislative Department, Ministry of Law and Justice",
+              "publication_date": "1985-11-14",
+              "source_type": "official_document"
+            },
+            "excerpt": "Section 8 prohibits the cultivation of any cannabis plant or the production, possession, sale, purchase, transport, warehousing, use, import or export.",
+            "relationship": "SUPPORTS"
+          }
+        ]
+      },
+      {
+        "claim_id": "CLM-NEWS-002",
+        "original_claim": {
+          "claim_id": "CLM-NEWS-002",
+          "claim": "Market Research Future projects that an 'India Legal Marijuana Market' could grow to USD 2501.1 Million by 2035.",
+          "evidence": [
+            {
+              "source": {
+                "title": "India Legal Marijuana Market Size, Share, Trends, By 2035",
+                "url": "https://www.marketresearchfuture.com/reports/india-legal-marijuana-market-53668",
+                "publisher": "Market Research Future",
+                "publication_date": "2024-01-01",
+                "source_type": "market_report"
+              },
+              "excerpt": "The Legal Marijuana market is projected to grow from 1035.41 USD Million in 2025 to 2501.1 USD Million by 2035.",
+              "relationship": "CONTEXTUALIZES"
+            }
+          ],
+          "researcher_confidence": 0.8
+        },
+        "status": "DISPUTED",
+        "explanation": "While the market research report exists, the figures are based on the premise of future legalization. Presenting this as a current 'legal market' is misleading.",
+        "relevant_evidence": [
+          {
+            "source": {
+              "title": "India Legal Marijuana Market Size, Share, Trends, By 2035",
+              "url": "https://www.marketresearchfuture.com/reports/india-legal-marijuana-market-53668",
+              "publisher": "Market Research Future",
+              "publication_date": "2024-01-01",
+              "source_type": "market_report"
+            },
+            "excerpt": "The Legal Marijuana market is projected to grow from 1035.41 USD Million in 2025 to 2501.1 USD Million by 2035.",
+            "relationship": "CONTEXTUALIZES"
+          }
+        ]
+      },
+      {
+        "claim_id": "CLM-CTX-008",
+        "original_claim": {
+          "claim_id": "CLM-CTX-008",
+          "claim": "Some Indian states, like Uttarakhand, have enacted policies to allow the cultivation of industrial hemp for industrial purposes.",
+          "evidence": [
+            {
+              "source": {
+                "title": "Uttarakhand becomes first Indian state to legalize industrial hemp cultivation",
+                "url": "https://timesofindia.indiatimes.com/city/dehradun/uttarakhand-becomes-first-indian-state-to-legalize-industrial-hemp-cultivation/articleshow/63148419.cms",
+                "publisher": "The Times of India",
+                "publication_date": "2018-03-05",
+                "source_type": "news_outlet"
+              },
+              "excerpt": "Uttarakhand has become the first state in India to legally permit the cultivation of industrial hemp.",
+              "relationship": "SUPPORTS"
+            }
+          ],
+          "researcher_confidence": 1.0
+        },
+        "status": "VERIFIED",
+        "explanation": "Specific states have allowed for industrial hemp, which is distinct from the general legalization of marijuana.",
+        "relevant_evidence": [
+          {
+            "source": {
+              "title": "Uttarakhand becomes first Indian state to legalize industrial hemp cultivation",
+              "url": "https://timesofindia.indiatimes.com/city/dehradun/uttarakhand-becomes-first-indian-state-to-legalize-industrial-hemp-cultivation/articleshow/63148419.cms",
+              "publisher": "The Times of India",
+              "publication_date": "2018-03-05",
+              "source_type": "news_outlet"
+            },
+            "excerpt": "Uttarakhand has become the first state in India to legally permit the cultivation of industrial hemp.",
+            "relationship": "SUPPORTS"
+          }
+        ]
+      }
+    ],
+    "final_article": "There is no evidence to support the claim that the Indian Parliament has recently passed legislation to legalize marijuana. Current reports circulating in certain digital spaces have conflated speculative market research with legislative reality. Under the Narcotic Drugs and Psychotropic Substances (NDPS) Act of 1985, cannabis production, sale, and possession remain illegal in India, with limited exceptions for the traditional use of 'bhang' (leaves) and state-specific policies for controlled industrial hemp cultivation. Market projections citing a multi-billion dollar 'legal' marijuana market are predicated on the hypothetical outcome of future policy changes rather than the current legal landscape. Investors and the public are cautioned that these figures do not represent an existing, taxed economic sector in India.",
+    "unresolved_questions": [
+      "Are there any pending government committees currently evaluating a formal change to the NDPS Act?",
+      "What is the specific tax revenue potential of industrial hemp compared to a theoretical recreational cannabis market?"
+    ]
+  },
+  "jester_report": {
+    "humorous_headline": "Parliament Passes Nothing, But Investors Are Already Spending Their Imaginary Billions",
+    "humorous_article": "Break out the snacks and cancel the victory parade: the Indian Parliament did not, in fact, legalize marijuana. Despite what your uncle’s WhatsApp group is currently hallucinating, the Narcotic Drugs and Psychotropic Substances (NDPS) Act of 1985 is still very much the party-pooper in charge. Section 8 of that act remains the ultimate ‘do not pass go, do not collect $250 million’ rule, strictly prohibiting the cultivation, sale, and possession of cannabis. \n\nMeanwhile, in the world of ‘let’s pretend,’ some market researchers have projected a dazzling multi-million dollar ‘legal’ industry by 2035. This report is being treated as gospel by people who clearly haven't realized that basing an economic forecast on a law that doesn’t exist is like calculating the ROI on a unicorn farm. While we applaud the creative spirit, this is a hypothetical scenario, not a government policy. To be clear: the current legal landscape is about as ‘legal’ as a three-dollar bill. \n\nTo be fair to the confused masses, Uttarakhand does allow for the cultivation of industrial hemp, but unless you’re planning on wearing your dinner, that’s not quite the ‘recreational’ news the internet was hoping for. So, until the government decides to actually change the NDPS Act—which, for the record, they haven't—the only thing burning in India is the sheer ambition of investors banking on a law that exists only in their spreadsheets."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP_EUROPEAN_ENERGY_001",
+  "story_id": "Europe's energy and fuel supply pressure following attacks on Middle Eastern energy infrastructure",
+  "title": "Energy Security Alert: Saudi Pipeline Disruptions Exacerbate Europe’s Crude Supply Crisis",
+  "description": "Recent drone attacks on Saudi Arabian pipeline infrastructure, coupled with broader instability in the Strait of Hormuz, have triggered a significant oil supply shock for European markets. European refineries face immediate delivery constraints, with benchmark prices reflecting mounting economic and inflationary pressures across the EU.",
+  "video_path": "/Users/abhishek/Desktop/agy2_projects/Jester's Newsroom/artifacts/episodes/EP_EUROPEAN_ENERGY_001/final_cut.mp4",
+  "duration_ms": 127500,
+  "claims_provenance": [
+    {
+      "claim_id": "CLM-NEWS-001",
+      "claim_text": "The Saudi energy ministry announced a precautionary shutdown on 10 September after drone attacks on the pipeline in the Riyadh and Medina regions the previous day.",
+      "verification_status": "VERIFIED",
+      "senior_report_id": "SR_EP_EUROPEAN_ENERGY_001",
+      "source_publishers": [
+        "Euronews"
+      ],
+      "scene_ids": [
+        "SCENE-002",
+        "SCENE-003"
+      ]
+    },
+    {
+      "claim_id": "CLM-SKEP-003",
+      "claim_text": "Saudi Arabia told European refineries to not expect any crude oil deliveries.",
+      "verification_status": "PROBABLE",
+      "senior_report_id": "SR_EP_EUROPEAN_ENERGY_001",
+      "source_publishers": [
+        "Middle East Eye"
+      ],
+      "scene_ids": [
+        "SCENE-004",
+        "SCENE-005"
+      ]
+    },
+    {
+      "claim_id": "CLM-CTX-004",
+      "claim_text": "The disruption of shipping through the Strait of Hormuz has sharply reduced global flows of seaborne oil.",
+      "verification_status": "VERIFIED",
+      "senior_report_id": "SR_EP_EUROPEAN_ENERGY_001",
+      "source_publishers": [
+        "CEPR"
+      ],
+      "scene_ids": []
+    }
+  ],
+  "render_plan_id": "PLAN_EP_EUROPEAN_ENERGY_001",
+  "status": "published",
+  "created_at": "2026-09-19T20:32:23.046215Z"
+}
